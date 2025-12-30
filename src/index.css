@@ -1,0 +1,138 @@
+@import "tailwindcss";
+body {
+  background-color: black;
+  color: white;
+  overflow-x: hidden;
+}
+
+/* =========================
+   MOBILE RESPONSIVE ONLY
+========================= */
+@media (max-width: 768px) {
+
+  /* ---------- MAIN WRAPPER ---------- */
+  .box {
+    width: 100%;
+    padding: 0 12px;
+    display: flex;
+    justify-content: center;
+  }
+
+  .card {
+    width: 100%;
+    margin-top: 20px;
+  }
+
+  /* ---------- MAIN HEADING ---------- */
+  .box .card h1 {
+    font-size: 30px;
+    text-align: center;
+  }
+
+  .box .card p {
+    font-size: 14px;
+    text-align: center;
+    margin-bottom: 16px;
+  }
+
+  /* ---------- INPUT CONTAINER ---------- */
+  .card > div {
+    width: 100%;
+  }
+
+  .card > div > div {
+    width: 100%;
+    padding: 16px;
+  }
+
+  /* ---------- ADD TASK HEADING ---------- */
+  .card > div > div h1 {
+    font-size: 16px;
+    margin-bottom: 8px;
+  }
+
+  /* ---------- INPUT & TEXTAREA ---------- */
+  .card input,
+  .card textarea {
+    width: 100%;
+    font-size: 14px;
+  }
+
+  /* ---------- BUTTON ---------- */
+  .card button {
+    width: 100%;
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  /* ---------- FILTER BUTTONS ---------- */
+  .filter-box {
+    padding: 0 12px;
+  }
+
+  .filter-box-two {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .filter-box-two button {
+    flex: 1;
+    font-size: 13px;
+    padding: 6px 0;
+  }
+
+  /* ---------- TASK LIST ---------- */
+  .task-box {
+    width: 95%;
+    margin-top: 16px;
+    padding: 12px;
+  }
+
+  .task-box > div {
+    text-align: center;
+  }
+
+  .task-box h3 {
+    font-size: 15px;
+  }
+
+  .task-box p {
+    font-size: 13px;
+  }
+
+  /* ---------- STATS ---------- */
+  .stats-btn {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-size: 14px;
+    text-align: center;
+  }
+
+  /* ---------- EMPTY STATE ---------- */
+  .empty-box {
+    font-size: 14px;
+    margin-top: 20px;
+    text-align: center;
+  }
+}
+
+/* =========================
+   EXTRA SMALL PHONES
+========================= */
+@media (max-width: 480px) {
+
+  .box .card h1 {
+    font-size: 26px;
+  }
+
+  .task-box {
+    width: 100%;
+  }
+
+  .filter-box-two {
+    flex-direction: column;
+    gap: 6px;
+  }
+}
